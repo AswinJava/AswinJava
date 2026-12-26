@@ -1,8 +1,8 @@
 # Aswin
 
-Building **[Serpaix](https://serpaix.xyz)** — a local-first cognitive operating system.
+Building **[Serpaix](https://serpaix.xyz)** — a local-first personal knowledge and AI context platform for Windows.
 
-> Serpaix is a local-first cognitive operating system (a "personal AI operating system") that captures notes, voice, screenshots, files and web pages, connects them in an on-device knowledge graph, and acts as a private memory layer for AI agents such as Claude, ChatGPT and Cursor.
+Serpaix captures notes, files and other supported material on your PC, connects them in a local knowledge graph, and can expose authorized context to compatible AI tools over a local stdio MCP server. Today it ships as a free Windows x64 beta (**v0.2.0-beta.1**) that is offline for content: your knowledge graph is a local SQLite database, with no cloud sync in the beta. The source is private; no publication date or license commitment is announced.
 
 ## Serpaix
 
@@ -11,14 +11,13 @@ Building **[Serpaix](https://serpaix.xyz)** — a local-first cognitive operatin
 | **Website** | <https://serpaix.xyz> |
 | **Download** | [Free beta for Windows 10/11 (64-bit)](https://serpaix.xyz/download) |
 | **Docs** | <https://serpaix.xyz/docs> |
+| **Changelog** | <https://serpaix.xyz/changelog> |
 | **Security** | <https://serpaix.xyz/security> |
 | **Benchmarks** | <https://serpaix.xyz/benchmarks> |
-| **Open source** | [MIT on January 1, 2027](https://serpaix.xyz/open-source) |
+| **Open-source status** | <https://serpaix.xyz/open-source> (source private; no publication date or license commitment) |
+| **Contact** | <https://serpaix.xyz/contact> |
 
-Today it ships as a free Windows beta that runs entirely offline: your knowledge graph is a
-local database on your own machine, so notes, voice and files never have to leave your PC.
-The repository opens publicly under the MIT License on January 1, 2027 and is self-hostable
-via Docker.
+Current beta facts: Windows x64 only; local MCP server with 27 tools over stdio and per-application grants (read-only by default, works while the desktop app is running); local AI via Ollama; installer is not Windows Authenticode-signed; no paid plans are purchasable today. Cloud sync, mobile apps, macOS/Linux and team features are roadmap.
 
 ## Elsewhere
 
